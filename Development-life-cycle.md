@@ -1,5 +1,3 @@
-# Development life cycle
-
 # 👀 Analyseren:
 
 Als eerste ben ik begonnen met het analyseren van de opdracht. Dit heb ik gedaan door de `[INSTRUCTIONS.md](http://INSTRUCTIONS.md)` van de Component-Library leertaak en de Component-Building-Block deeltaak goed door te lezen. 
